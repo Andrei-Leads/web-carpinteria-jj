@@ -1,11 +1,11 @@
-# Demo Beguer Carpinteros (17-dic-2026)
+# Demo Carpintería J&J (17-dic-2026)
 
-Lead: Antonio, Beguer Carpinteros (Av. de Catalunya 29, Santa Coloma de Gramenet). Ficha: lead_key `ChIJo3Z41fS8pBIRscrTg9q5KrA`. Videollamada lunes 21-dic 17:00 (lo ve con su hermano).
+Lead: Alfonso, Carpintería J&J (Av. de la Trocha, parcela 29, junto a Muebles Ocaña, Mairena del Alcor, Sevilla). Ficha: lead_key `ChIJF4CtDyOJEg0R3hHW08GdrjA`. Llamada 17-dic 20:30. Gancho: mejorar sus reseñas (tiene 1, de 1★).
 
-- **Fotos:** su ficha de Google no tiene fotos. Todas son de IA (las del template, decisión de Ysst). Van como `galeria` («Piezas»), no como `trabajos`: sin ubicaciones ni años inventados. Con fotos reales de Antonio: pasar a `trabajos` con `origen: "cliente"`.
-- **Provisional, confirmar con Antonio:** servicios (6 genéricos), WhatsApp (= móvil 669 48 24 42), email (`.example`), nombre legal y NIF (`B00000000`), zonas, si es autónomo o sociedad.
-- **Quitado del template por no constar:** reseñas y valoración (la ficha tiene 1 reseña sin texto), garantías, marcas, equipo, historia, preguntas, año de fundación, redes.
-- **Cambios de texto:** menú «Obrador» → «Taller»; asistente «plano del interiorista» → «plano o medidas».
+- **Fotos:** las 8 de su ficha de Google que se ven sin iniciar sesión (de 253; subidas por el negocio en 2022), `origen: "ficha-google"`, en `public/fotos/` (WebP 90). Van como `trabajos` (títulos y textos según lo que se ve en cada foto). Descartada una de un marco roto. Con más fotos de Alfonso: añadir trabajos.
+- **Provisional, confirmar con Alfonso:** servicios (6, sacados de sus fotos), títulos de los trabajos, WhatsApp (= móvil 661 96 33 80), email (`.example`), nombre legal y NIF (`B00000000`), zonas, si es autónomo o sociedad.
+- **Quitado por no constar:** reseñas y valoración (1 reseña de 1★), garantías, marcas, equipo, historia, preguntas, año de fundación, redes, años de los trabajos.
+- **Cambios de texto:** menú «Taller»; mensaje general de WhatsApp «Hola, he visto vuestros trabajos en la web y quiero pedir presupuesto.» (`contacto.mensajeWhatsapp`).
 
 ---
 
